@@ -1,0 +1,18 @@
+EMAIL SYSTEM GENERATOR
+
+Fungsi:
+- Maksimal 5 identitas email lokal per periode.
+- Cooldown 5 jam setelah generator digunakan.
+- Tidak membuat akun Gmail/Outlook/Proton atau layanan email sungguhan.
+- Tidak mengirim OTP, spam, atau pesan otomatis.
+- Data tersimpan di data.json.
+
+File utama:
+- run.py       -> program utama
+- data.json    -> dibuat otomatis setelah program pertama dijalankan
+- README.md    -> dokumentasi
+- .gitignore   -> file yang diabaikan Git
+- LICENSE      -> MIT License
+- email_generator.txt -> ringkasan penggunaan
+- generator.js -> contoh generator lokal JavaScript
+- generator.cpp -> contoh generator lokal C++
