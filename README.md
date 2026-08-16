@@ -17,7 +17,7 @@ Generator identitas email **lokal/simulasi** untuk Python, Termux/Android, dan t
 ```bash
 pkg update && pkg upgrade
 pkg install python git
-git clone https://github.com/username/email-system-generator.git
+git clone https://github.com/saputraandika28358-sudo/Email-Generate.git
 cd email-system-generator
 python run.py
 ```
